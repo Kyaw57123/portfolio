@@ -4,6 +4,15 @@ document.addEventListener('DOMContentLoaded', function() {
         const projectsData = [
 
             {
+                title: 'work experience',
+                image: 'work.png',
+                description: 'My first role as a Junior Backend Developer, focusing on backend business logic, API and UI testing, database operations, and deployment/testing environments.',
+                tags: ['Juinor Back-end', 'API testing'],
+                category: ['work experience'],
+                github: 'https://github.com/Kyaw57123/MealMate' 
+            },
+
+            {
                 title: 'Android App',
                 image: 'mealmate.png',
                 description: 'This is my hands-on project experience developing an Android app called MealMate using native Java in Android Studio.',
